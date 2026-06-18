@@ -1,0 +1,32 @@
+BRIDGE and Benchmark Environment Requirements
+
+1. Operating system
+   - BRIDGE is standard C++20 and can be built on Windows, macOS, or Linux.
+   - The Visual Studio project files in BRIDGE are intended for Windows/MSVC.
+   - The Benchmark pipeline was tested on macOS with Python 3 and Java 11.
+
+2. BRIDGE C++ pipeline
+   - Required compiler: any C++20-compatible compiler, such as MSVC, clang++, or g++.
+   - External C++ libraries: none; BRIDGE only uses the C++ standard library.
+   - Example macOS/Linux build command from code/BRIDGE:
+     clang++ -std=c++20 -O2 main.cpp BandedDP.cpp BayesEstimator.cpp GraphCollapse.cpp HashEngine.cpp -o bridge
+   - Example run command from code/BRIDGE:
+     ./bridge
+   - The executable expects input_umis.tsv in the current working directory and writes collapsed_roots.tsv.
+
+3. Benchmark Python pipeline
+   - Required Python: Python 3.10 or later.
+   - Required Python packages: numpy, pandas, matplotlib.
+   - Recommended install command:
+     python3 -m pip install numpy pandas matplotlib
+   - The benchmark script is code/Benchmark/run_umi_benchmark.py.
+   - Example run command from the project root:
+     python3 code/Benchmark/run_umi_benchmark.py
+   - By default, generated benchmark outputs are written to code/Benchmark/results.
+
+4. Benchmark external tools
+   - Calib simulation helper scripts are vendored under code/Benchmark/tools/calib.
+   - UMICollapse is vendored under code/Benchmark/tools/umicollapse.
+   - Required Java runtime for UMICollapse: Java 11 or later.
+   - UMICollapse Java dependencies htsjdk-2.19.0.jar and snappy-java-1.1.7.3.jar are included under code/Benchmark/tools/umicollapse/lib.
+   - No network access is required to run the current benchmark because the required scripts, dataset files, jar, and jar dependencies are already included.

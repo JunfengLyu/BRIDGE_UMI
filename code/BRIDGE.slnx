@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BRIDGE/BRIDGE.vcxproj" Id="92a9203b-3c0b-4070-8e32-1e59e8b18ce7" />
+</Solution>

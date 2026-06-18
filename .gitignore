@@ -1,0 +1,13 @@
+.DS_Store
+*.suo
+*.VC.db
+*.VC.opendb
+.vs/
+**/__pycache__/
+*.pyc
+code/Benchmark/results/
+code/BRIDGE/bridge
+code/BRIDGE/bridge_test
+*.o
+*.obj
+*.exe

@@ -1,0 +1,11 @@
+key	value
+calib_repo	data/calib
+num_true_roots	400
+unique_observed_umis	1326
+total_reads_after_pcr	13326
+ambiguous_unique_umis	0
+umi_length	16
+pcr_cycles	7
+pcr_duplication_rate	0.65
+pcr_error_rate	0.003
+seed	20260617
